@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可编辑幻灯片</title>
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+
+<div id="stage">
+  <div id="deck">
+{{SLIDES}}
+  </div>
+</div>
+
+<div id="hud">
+  <button id="hud-toggle" title="收起 / 展开工具条（H）">⌃</button>
+  <button id="btn-ov" title="总览（O）">▦ 总览</button>
+  <button id="btn-edit" title="编辑（E）">✎ 编辑</button>
+  <button id="btn-save" class="primary" title="保存（Ctrl+S）">💾 保存</button>
+  <button id="btn-saveas" title="另存为…">⭳ 另存</button>
+  <button id="btn-print" title="打印 / 导出 PDF（P）">⎙ PDF</button>
+  <span id="insert-bar" class="insert-bar">
+    <button data-ins="text" class="ins">＋文本框</button>
+    <button data-ins="card" class="ins">＋卡片</button>
+    <button data-ins="chip" class="ins">＋标签</button>
+    <button data-ins="rect" class="ins">＋矩形</button>
+    <button data-ins="circle" class="ins">＋圆形</button>
+    <button data-ins="line" class="ins">＋横线</button>
+    <button data-ins="img" class="ins">＋图片</button>
+  </span>
+  <span id="dirty-tip" class="dirty-tip">● 有未保存的修改</span>
+  <span class="hud-help" title="← → 翻页 · E 编辑 · Shift+拖动 移动 · Ctrl+S 保存 · H 收起">← → 翻页 · E 编辑 · Shift+拖动 移动 · Ctrl+S 保存 · H 收起</span>
+</div>
+
+<div id="counter">1 / 1</div>
+
+<div id="overview">
+  <h3>全部页面 — 点击跳到任意页</h3>
+  <div id="ov-grid"></div>
+</div>
+
+<script>
+{{JS}}
+</script>
+</body>
+</html>
