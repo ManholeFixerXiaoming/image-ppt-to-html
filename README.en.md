@@ -2,7 +2,13 @@
 
 [简体中文](README.md) · English
 
-Rebuild image-based PowerPoint slides as a **standalone, offline-editable HTML deck**. The scripts extract slide images, assemble HTML, and render previews. An agent or a person reconstructs the layouts and checks the text and numbers against the source; this is not a one-click OCR converter.
+## What problem does this skill solve?
+
+Text-to-image models can produce compelling slide designs, but their rendered text may contain garbled characters, misspellings, missing words, or incorrect numbers. Once the entire slide is flattened into an image, changing a word or moving a heading often means regenerating the whole slide.
+
+**Use image generation for the visual design and HTML for editable content.** Treat the generated image as a layout reference. Rebuild headings, body text, and key numbers as real text, checking them against the original material rather than copying generation errors. Edit, move, or delete individual elements in the browser. Complex illustrations, photos, and charts can stay as separate images; text inside those images remains non-editable.
+
+The output is a **standalone, offline-editable HTML file**, not a native editable PPTX or a one-click OCR or text-correction tool. Scripts handle image extraction, assembly, and previews; an agent or a person verifies the content and rebuilds the layout.
 
 ## Recommended workflow
 
